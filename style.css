@@ -1,0 +1,126 @@
+/* Reset dasar agar tampilan konsisten di semua browser */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f9f9f9;
+    padding-bottom: 50px;
+}
+
+/* Header & Navigasi */
+header {
+    background-color: #fff;
+    padding: 20px 0;
+    border-bottom: 1px solid #eee;
+    margin-bottom: 40px;
+}
+
+nav {
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* Kontainer Utama */
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.welcome-text {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.welcome-text h1 {
+    font-size: 2.5rem;
+    color: #111;
+}
+
+/* Gaya Postingan */
+.post {
+    background: #fff;
+    padding: 30px;
+    margin-bottom: 50px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.post-title {
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+    text-align: center;
+    font-weight: 600;
+}
+
+/* Wadah Gambar agar di Tengah dan Ukuran Sama */
+.image-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-container img {
+    width: 100%;
+    max-width: 300px;      /* Lebar foto seragam */
+    height: 400px;         /* Tinggi foto seragam */
+    object-fit: cover;     /* Foto tidak akan gepeng */
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+footer {
+    background: #fff;
+    margin-top: 50px;
+    padding: 60px 0;
+    border-top: 1px solid #eee;
+    text-align: center;
+}
+
+.footer-content {
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-logo {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #777;
+}
+
+.footer-links ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.footer-links li {
+    color: #007bff;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.footer-links li:hover {
+    text-decoration: underline;
+}
